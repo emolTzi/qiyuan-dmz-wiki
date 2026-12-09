@@ -354,4 +354,37 @@ function kiCard(x,i){
     <ul>${a.lines.map(l=>`<li>${l}</li>`).join('')}</ul></div>`).join('');
 })();
 
+/* ---------------- 更新日志（changelog.html） ---------------- */
+(function initChangelog(){
+  const host=$('#changelogList'),tabs=$('#changelogFilters');
+  if(!host||!tabs||typeof CHANGELOGS==='undefined')return;
+  let filter='all';
+  const render=()=>{
+    const items=CHANGELOGS.filter(x=>filter==='all'||x.kind===filter);
+    host.innerHTML=items.map((c,idx)=>{
+      const badge=c.latest?'<span class="cl-badge live">当前线上</span>':(c.kind==='config'?'<span class="cl-badge cfg">配置 / 阶段</span>':'<span class="cl-badge rel">版本发布</span>');
+      const tags=(c.highlights||[]).map(t=>`<span class="cl-tag">${esc(t)}</span>`).join('');
+      const secs=c.sections.map(s=>`<div class="cl-sec"><h6>${esc(s.label)}</h6><ul>${s.items.map(it=>`<li>${it}</li>`).join('')}</ul></div>`).join('');
+      return `<details class="cl-card panel reveal" ${idx<2?'open':''}>
+        <span class="corner tl"></span><span class="corner br"></span>
+        <summary class="cl-head">
+          <div class="cl-meta">${badge}<span class="cl-ver">${esc(c.ver)}</span><span class="cl-date">${esc(c.date)}</span></div>
+          <h4>${esc(c.title)}</h4>
+          <div class="cl-tags">${tags}</div>
+        </summary>
+        <div class="cl-body">${secs}</div>
+      </details>`;
+    }).join('');
+    observeReveals();
+  };
+  tabs.innerHTML=[['all','全部更新'],['major','正式版本'],['config','配置与热修']]
+    .map(([k,n])=>`<button class="kf${k==='all'?' active':''}" style="--kc:#3ee2ff" data-f="${k}">${n}</button>`).join('');
+  $$('#changelogFilters .kf').forEach(b=>b.addEventListener('click',()=>{
+    filter=b.dataset.f;
+    $$('#changelogFilters .kf').forEach(x=>x.classList.toggle('active',x===b));
+    render();
+  }));
+  render();
+})();
+
 observeReveals();

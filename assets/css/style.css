@@ -544,3 +544,28 @@ code{font-family:var(--font-en);font-size:.92em;color:#ffd9a8;background:rgba(25
 .qa-a::before{content:"A";display:inline-block;font-family:var(--font-en);color:var(--cyan);margin-right:9px;
   border:1px solid rgba(62,226,255,.4);border-radius:6px;padding:0 7px;font-size:12px;vertical-align:2px}
 
+/* ---- 更新日志 ---- */
+.cl-toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:10px 0 18px}
+.cl-filters{display:flex;flex-wrap:wrap;gap:8px}
+.cl-live-note{font-size:12.5px;color:var(--dim)}
+.cl-list{display:flex;flex-direction:column;gap:14px}
+.cl-card{padding:0;overflow:hidden}
+.cl-head{list-style:none;cursor:pointer;padding:18px 22px;display:flex;flex-direction:column;gap:8px}
+.cl-head::-webkit-details-marker{display:none}
+.cl-head h4{font-size:16.5px;letter-spacing:1.2px;color:#fff;margin:0}
+.cl-meta{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-family:var(--font-en);font-size:12px}
+.cl-ver{color:var(--gold);font-weight:700;letter-spacing:.8px}
+.cl-date{color:var(--dim2)}
+.cl-badge{font-size:11px;padding:2px 9px;border-radius:99px;letter-spacing:1px;border:1px solid transparent}
+.cl-badge.live{color:#59ffa0;border-color:rgba(89,255,160,.45);background:rgba(89,255,160,.08)}
+.cl-badge.rel{color:var(--cyan);border-color:rgba(62,226,255,.35);background:rgba(62,226,255,.06)}
+.cl-badge.cfg{color:var(--orange);border-color:rgba(255,122,24,.38);background:rgba(255,122,24,.07)}
+.cl-tags{display:flex;flex-wrap:wrap;gap:6px}
+.cl-tag{font-size:11.5px;color:var(--dim);padding:2px 9px;border-radius:7px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+.cl-body{padding:4px 22px 18px;border-top:1px dashed rgba(158,178,255,.16);display:grid;gap:12px}
+.cl-sec h6{font-size:12.5px;letter-spacing:1.5px;color:var(--cyan);margin:10px 0 6px}
+.cl-sec ul{list-style:none;margin:0;padding:0}
+.cl-sec li{font-size:13.2px;color:#cfd7ee;padding:4px 0 4px 16px;position:relative;line-height:1.75}
+.cl-sec li::before{content:"▸";position:absolute;left:0;color:var(--orange)}
+.cl-sec li b{color:#ffe2b8}
+
