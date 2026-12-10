@@ -43,15 +43,15 @@ const BALL_SVG=(()=>{ // 龙珠 SVG 生成器（n 星）
 (function footer(){
   const f=document.createElement('footer');f.id='about';f.className='chapter';
   f.innerHTML=`<div class="wrap"><div class="foot-grid">
-      <div><h6>关于本 Wiki</h6><p>「祈愿龙珠」全种族玩家 Wiki —— 数据整理自服务端运行配置（2026-09 快照），基于 DragonMineZ 2.1.3 祈愿魔改版，面向玩家呈现。</p></div>
+      <div><h6>关于本 Wiki</h6><p>「祈愿龙珠（Invoke:DragonWish）」官方游戏 Wiki —— 基于 DragonMineZ 2.1.3 祈愿魔改版服务端配置整理，同步线上最新版本。</p></div>
       <div><h6>阅读指引</h6><ul>
         <li>▸ 形态表高亮数字 = 该形态组内最高倍率</li>
         <li>▸ 消耗为负 = 该形态反过来恢复对应资源</li>
         <li>▸ 门槛四项依次为：变身 / 叠加 / 瞬变 / 自由</li>
         <li>▸ 标「任务解锁」的条目无法直接用 TP 购买</li></ul></div>
-      <div><h6>声明</h6><p>本站为非官方玩家资料站，仅作数据查询参考；游戏内实际数值以服务器当前版本为准。Dragon Ball 相关版权归原作所有。</p></div>
+      <div><h6>声明</h6><p>本站为「祈愿龙珠」服务器官方玩家资料库，游戏内实际数值以服务器当前线上版本为准。Dragon Ball 相关版权归原作所有。</p></div>
     </div>
-    <div class="foot-bottom"><span>IDW · INVOKE:DRAGONWISH · 2026-09 数据快照</span>
+    <div class="foot-bottom"><span>IDW · INVOKE:DRAGONWISH · 官方游戏 Wiki</span>
       <span class="fbs"><svg width="14" height="14" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#ff7a18"/><polygon points="32,20 34.7,27.8 43,27.9 36.3,32.9 38.8,40.9 32,36 25.2,40.9 27.7,32.9 21,27.9 29.3,27.8" fill="#c41e14"/></svg>集齐七颗龙珠，召唤神龙</span></div></div>`;
   document.body.appendChild(f);
 })();

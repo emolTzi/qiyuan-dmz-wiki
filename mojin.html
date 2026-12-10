@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ff7a18'/%3E%3Cpolygon points='32,20 34.7,27.8 43,27.9 36.3,32.9 38.8,40.9 32,36 25.2,40.9 27.7,32.9 21,27.9 29.3,27.8' fill='%23c41e14'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/css/style.css?v=12">
+<link rel="stylesheet" href="assets/css/style.css?v=13">
 </head>
 <body>
 <canvas id="stars"></canvas>
@@ -18,12 +18,12 @@
 <main class="page"><div class="wrap">
 
   <header class="page-hero">
-    <a class="crumb" href="play.html">← 玩法星域</a>
+    <a class="crumb" href="play.html">← 服务器玩法</a>
     <h1>摸金行动</h1><div class="en">Extraction · Xiagu</div>
     <p class="lead">进入地图「归墟峡谷」，搜刮物资、击败敌人，<b style="color:var(--gold)">从撤离点带出去的才算你的</b>。死亡掉落安全箱外的背包与副手物品，护甲按区域概率掉落。</p>
   </header>
 
-  <div class="ki-group-title reveal"><h4>怎么进</h4><div class="line"></div></div>
+  <div class="ki-group-title reveal"><h4>进入方式</h4><div class="line"></div></div>
   <div class="panel reveal" style="padding:18px 22px;font-size:13.5px;color:var(--dim);line-height:1.9">
     <p>· 按 <span class="kbd">O</span> → 摸金行动 → 读完本局与撤离提示 →「整备并进入一局」。</p>
     <p>· <code>/mojin</code> 等指令对普通玩家只显示 O 键提示，<b>不能绕过整备流程</b>；图内无法传送逃跑，撤离或「放弃本局」才会回来。</p>
@@ -44,7 +44,7 @@
     撤离倒计时 <b>15 秒</b>（条件撤离点 20 秒；付费信标固定 3 秒，不享受队友减时）；圈内每多一名队友 −2 秒，下限 8 秒；撤离中<b style="color:var(--red)">被击中 +3 秒</b>——最后一程别恋战。
   </div>
 
-  <div class="ki-group-title reveal"><h4>暴露指数（本玩法的灵魂）</h4><div class="line"></div></div>
+  <div class="ki-group-title reveal"><h4>暴露指数机制</h4><div class="line"></div></div>
   <p class="reveal" style="font-size:13px;color:var(--dim2);margin:0 0 12px">你的每个动作都会积累暴露值（自然衰减 1/秒）。</p>
   <div class="stat-grid">
     <div class="stat-card panel reveal"><h3 style="margin:0 0 10px;font-size:15px">行为积累</h3>
@@ -66,17 +66,17 @@
         </tbody></table></div></div>
   </div>
   <div class="panel reveal" style="padding:14px 20px;margin-top:12px;font-size:13px;color:var(--dim);line-height:1.8">
-    巅峰系数 ≥1.4 的强者入场自带 +15 暴露——数值越高，越要苟。
+    巅峰系数 ≥1.4 的玩家入场自带 +15 暴露——战力越高，越需要注意隐蔽。
   </div>
 
   <div class="ki-group-title reveal"><h4>死亡与保险</h4><div class="line"></div></div>
   <div class="panel reveal" style="padding:18px 22px;font-size:13.5px;color:var(--dim);line-height:1.9">
     <p>· <b>死亡掉装备</b>：护甲掉落概率 = min(60%, 30% + 区域死亡损失系数)，归墟峡谷为 40%，最高危险区 60%；背包与副手掉落物有 10 秒拾取延迟，期间任何人都不能捡；护甲掉落没有这段额外延迟。</p>
-    <p>· <b>安全箱</b>是保底：初始 3 格，随境界提升 +2 格（上限 9 格）。开图后先把贵重物品存进安全箱（O 键行动终端里操作），死也死得体面。</p>
+    <p>· <b>安全箱</b>是保底：初始 3 格，随境界提升 +2 格（上限 9 格）。进图后建议先将贵重物品存入安全箱（在 O 键行动终端中操作），避免阵亡损失。</p>
     <p>· <b>连捷</b>：行动期间连续得手有收益加成，每次 +2%，最高 +10%。</p>
   </div>
 
-  <div class="ki-group-title reveal"><h4>文明周期（地图有作息）</h4><div class="line"></div></div>
+  <div class="ki-group-title reveal"><h4>文明周期（地图时段机制）</h4><div class="line"></div></div>
   <div class="stat-grid">
     <div class="stat-card panel reveal"><h3 style="margin:0 0 8px;font-size:15px;color:#59ffa0">活跃期 10:00–22:00</h3>
       <p style="font-size:13px;color:var(--dim);line-height:1.8">物资丰富但竞争激烈；每小时地图稳定度 −8.33，12 小时归零。</p></div>
@@ -100,6 +100,6 @@
   </div>
 
 </div></main>
-<script src="assets/js/cosmos.js?v=12"></script>
+<script src="assets/js/cosmos.js?v=13"></script>
 </body>
 </html>

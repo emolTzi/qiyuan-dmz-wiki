@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ff7a18'/%3E%3Cpolygon points='32,20 34.7,27.8 43,27.9 36.3,32.9 38.8,40.9 32,36 25.2,40.9 27.7,32.9 21,27.9 29.3,27.8' fill='%23c41e14'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/css/style.css?v=12">
+<link rel="stylesheet" href="assets/css/style.css?v=13">
 </head>
 <body>
 <canvas id="stars"></canvas>
@@ -18,9 +18,9 @@
 <main class="page"><div class="wrap">
 
   <header class="page-hero">
-    <a class="crumb" href="play.html">← 玩法星域</a>
+    <a class="crumb" href="play.html">← 服务器玩法</a>
     <h1>巅峰赛</h1><div class="en">Peak Arena · Ranked PvP</div>
-    <p class="lead">按战力匹配的排位 PvP：胜负结算巅峰积分与巅峰系数，系数直接转化为<b style="color:var(--gold)">全属性加成（封顶 +80%）</b>——打得好，全服都比你弱一截。</p>
+    <p class="lead">按战力匹配的排位 PvP：胜负结算巅峰积分与巅峰系数，系数直接转化为<b style="color:var(--gold)">全属性加成（上限 +80%）</b>，段位越高加成越强。</p>
   </header>
 
   <div class="ki-group-title reveal"><h4>参赛条件与入口</h4><div class="line"></div></div>
@@ -55,7 +55,7 @@
     <tr><td>段位播报</td><td>升降段全服/个人播报；段位凭证（层证、界徽）在对局中掉落，可在任务书兑换祈子（见 <a href="dungeon.html">地下城</a>）</td></tr>
     </tbody></table></div>
 
-  <div class="ki-group-title reveal"><h4>巅峰系数（打到就是赚）</h4><div class="line"></div></div>
+  <div class="ki-group-title reveal"><h4>巅峰系数加成</h4><div class="line"></div></div>
   <div class="panel reveal" style="padding:18px 22px;font-size:13.5px;color:var(--dim);line-height:1.9">
     <p>· 系数 = 1.0 + 按积分曲线计算（1000 分起算，越高越陡），<b style="color:var(--gold)">封顶 +80%</b>。</p>
     <p>· 系数作为永久 buff 叠加到<b>全属性</b>（STR / SKP / DEF / STM / VIT / PWR / ENE），并叠加形态倍率——巅峰选手打剧情、下本都更硬。</p>
@@ -66,10 +66,10 @@
   <div class="panel reveal" style="padding:18px 22px;font-size:13.5px;color:var(--dim);line-height:2">
     <p>· 出门带足仙豆/食物，竞技场里不能补给。</p>
     <p>· 打排位前先在地下城/剧情里练熟格挡（<span class="kbd">右键</span>）、锁定（<span class="kbd">Z</span>）、冲刺（<span class="kbd">R</span>）三件套。</p>
-    <p>· 连败别头铁——扣分减免有限，歇一局再战。</p>
+    <p>· 连败时扣分减免有限，建议调整状态后再继续排位。</p>
   </div>
 
 </div></main>
-<script src="assets/js/cosmos.js?v=12"></script>
+<script src="assets/js/cosmos.js?v=13"></script>
 </body>
 </html>

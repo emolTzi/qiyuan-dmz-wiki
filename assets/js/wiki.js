@@ -106,7 +106,7 @@ function formGroupHTML(g){
         <span class="tag cy">${formsN} 形态</span>
         <span class="tag gold">${r.racial.name.split('（')[0].split('/')[0]}</span>
         ${r.unlock?`<span class="tag rd">${r.unlock.includes('权限')?'权限门控':'免费'}</span>`:''}
-      </div><span class="rc-go">进入星域 ⟶</span></a>`;}).join('');
+      </div><span class="rc-go">查看详情 ⟶</span></a>`;}).join('');
 })();
 
 /* ---------------- 种族详情（race.html?r=xxx） ---------------- */
@@ -154,13 +154,13 @@ function formGroupHTML(g){
         <div class="rp-chips">${tp}</div></div>
       ${groups}
       <div class="rp-block panel reveal" style="padding:6px 0 0;border:none;background:none;box-shadow:none">
-        <h4 style="margin-bottom:4px">通用形态 · 全种族星环</h4>
-        <p class="ft-note" style="margin-top:0">界王拳、究极、自在极意、自我极意等形态环绕所有种族开放（个别形态有种族限制，以各组「适用」标注为准）。</p>
+        <h4 style="margin-bottom:4px">通用形态（全种族适用）</h4>
+        <p class="ft-note" style="margin-top:0">界王拳、究极、自在极意、自我极意等通用形态对所有种族开放（部分形态有种族或转世限制，详见各组「适用」标注）。</p>
       </div>
       ${universalGroupsHTML()}
       <div class="race-pager">
         <a class="btn btn-ghost" href="race.html?r=${prev.id}">⟵ ${prev.name}</a>
-        <a class="btn btn-primary" href="races.html">返回种族星系</a>
+        <a class="btn btn-primary" href="races.html">返回种族图鉴</a>
         <a class="btn btn-ghost" href="race.html?r=${next.id}">${next.name} ⟶</a>
       </div>
     </div>`;
