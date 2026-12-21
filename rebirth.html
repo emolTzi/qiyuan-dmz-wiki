@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>死亡与转世 · 地府复活与神龙转世 — 祈愿龙珠 IDW</title>
-<meta name="description" content="地府复活、占卜婆婆付费服务，以及当前开放的一转祈愿转世：等级、基础属性、圣化龙珠与保留规则。">
+<meta name="description" content="地府复活、占卜婆婆付费服务，以及当前开放的前三转祈愿转世：等级、基础属性、圣化龙珠与保留规则。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ff7a18'/%3E%3Cpolygon points='32,20 34.7,27.8 43,27.9 36.3,32.9 38.8,40.9 32,36 25.2,40.9 27.7,32.9 21,27.9 29.3,27.8' fill='%23c41e14'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="assets/css/style.css?v=17">
+<link rel="stylesheet" href="assets/css/style.css?v=18">
 </head>
 <body>
 <canvas id="stars"></canvas>
@@ -22,7 +22,7 @@
   <header class="page-hero">
     <a class="crumb" href="play.html">← 服务器玩法</a>
     <h1>死亡与转世</h1><div class="en">Afterlife &amp; Reincarnation</div>
-    <p class="lead">死亡后进入地府等待复活；完成本世旅程、试炼和圣化龙珠后可祈愿转世。当前开放至第 1 转，摸金死亡另按行动规则结算。</p>
+    <p class="lead">死亡后进入地府等待复活；完成本世旅程、试炼和圣化龙珠后可祈愿转世。当前开放至三转，摸金死亡另按行动规则结算。</p>
   </header>
 
   <details class="panel" style="padding:18px 22px;margin:16px 0;line-height:1.9"><summary style="cursor:pointer"><b>2026-12-12 · 武道修行与角色面板（2.1.3-qy0.1.17）</b></summary><p>按 O 打开冒险大厅，点「我的修行」或按 R。这里能查本章目标、任务地点、还缺哪颗龙珠和祈愿条件。龙珠取得记录按角色计算，祈愿前还要核对背包实物。</p><p>准备二转时，三门武道传承可以选修，无需练满。完成二转并解锁前章航路后，就能申请前往大魔界。准备三转时，按当前配置需要本族已装备的有效觉醒达到 5 级，压缩或释放任选一路达到本世上限 3 级。等级、基础属性、主线、材料与祭坛要求仍按角色实际判定。</p><p>一转后练「龟壳修行」，二转后挑战「村庄救援」，三转后在「绝招试练」借用本族绝招。每场三分钟，按角色记录最快用时。练习不消耗每日首胜，也不发放祈子和训练点。想找更强的对手，可从 O → 副本挑战进入邪恶分身或魔界夺招战。</p></details>
@@ -45,13 +45,13 @@
   <div class="ftable-scroll reveal"><table class="ft">
     <thead><tr><th>项目</th><th>规则</th></tr></thead><tbody>
     <tr><td>入口</td><td><code>/astra next</code> 查看缺项，<code>/astra materials</code> 查材料，<code>/astra balls</code> 查圣化球；在完整祈愿坛选择开始祈愿，再按提示确认。旧 <code>/reincarnate</code> 仅提供引导 <span class="tag" title="旧命令注册与别名未经生产核实">未核实</span></td></tr>
-    <tr><td>门槛（基础属性 / 等级）</td><td>六项基础属性总和：1 转 <b>10,000</b> → 2 转 <b>50,000</b> → 3 转 <b>150,000</b> → 4 转 <b>300,000</b> → 5 转 <b>450,000</b>；每转都需完成旅程与试炼并准备对应圣化龙珠。DMZ 等级依次为 1,500 / 8,000 / 24,000 / 48,000 / 72,000（代码默认）；当前仅开放 1 转</td></tr>
+    <tr><td>门槛（基础属性 / 等级）</td><td>按 O 打开「我的修行」，或用 <code>/astra next</code> 查看本世等级、属性、旅程与试炼要求。祈愿时请带齐对应的圣化龙珠。</td></tr>
     <tr><td>形态与技能</td><td><b style="color:#59ffa0">全部保留</b>——变强积累不会清零</td></tr>
     <tr><td>属性保留</td><td>六维回到初始模板；超出初始模板的已分配点 + 待分配点，按 1 转 50% → 2 转 40% → 3 转 25% → 4 转 10% → 5 转 0% 向下取整后放入待分配池，可免 TP 重分</td></tr>
     <tr><td>TP 成本</td><td>0–5 转的 TP 成本斜率依次为 1 / 0.75 / 0.5 / 0.25 / 0.25 / 0.25</td></tr>
-    <tr><td>正念与超负荷</td><td>普通气功上限 100%；超负荷至少需要 2 转，当前开放上限为 1 转，因此暂不可修炼超负荷。正念由独立技能等级控制</td></tr>
-    <tr><td>五世龙珠</td><td>地球 7 颗 → 那美克星 7 颗 → 大魔 3 颗 → 西里尔 2 颗 → 超级 7 颗；按对应章节完成试炼与圣化，后四转尚未开放</td></tr>
-    <tr><td>上限</td><td>最多 5 转；当前开放至 1 转</td></tr>
+    <tr><td>正念与超负荷</td><td>普通气功上限 100%；超负荷至少需要 2 转，具体学习条件以课程面板为准。正念由独立技能等级控制</td></tr>
+    <tr><td>五世龙珠</td><td>地球 7 颗 → 那美克星 7 颗 → 大魔 3 颗 → 西里尔 2 颗 → 超级 7 颗；按对应章节完成试炼与圣化，四转和五转尚未开放</td></tr>
+    <tr><td>上限</td><td>最多 5 转；当前开放至三转</td></tr>
     </tbody></table></div>
 
   <div class="ki-group-title reveal"><h4>三个容易混淆的系统</h4><div class="line"></div></div>
@@ -62,10 +62,10 @@
     <tr><td><b>洗点</b></td><td>丹迪「重置属性」/ 波伦伽许愿「属性重分配」</td><td>只返还已分配属性点，不动其他任何进度</td></tr>
     </tbody></table></div>
   <div class="panel reveal" style="padding:14px 20px;margin-top:12px;font-size:13px;color:var(--dim);line-height:1.8">
-    「祈愿转世」已开启，当前可完成<b>第 1 转</b>。祈愿确认默认限时 180 秒（代码默认）；按坛上提示完成确认，后续转数以开放进度为准。
+    「祈愿转世」已开启，当前可完成<b>前三转</b>。祈愿确认默认限时 180 秒（代码默认）；按坛上提示完成确认，后续转数以开放进度为准。
   </div>
 
 </div></main>
-<script src="assets/js/cosmos.js?v=17"></script>
+<script src="assets/js/cosmos.js?v=18"></script>
 </body>
 </html>
